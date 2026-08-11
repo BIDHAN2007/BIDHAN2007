@@ -14,5 +14,7 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=BIDHAN2007&icon=0&color=0)](https://visitcount.itsvg.in)
+# 📈 LeetCode Stats:
+[![LeetCode Stats](https://leetcard.jacoblin.cool/your-leetcode-username?theme=dark&font=Baloo%202&ext=activity)](https://leetcode.com/your-leetcode-username)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
